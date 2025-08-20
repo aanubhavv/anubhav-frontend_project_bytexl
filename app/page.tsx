@@ -463,9 +463,6 @@ export default function Tetris() {
   if (isSmallScreen) {
     return (
       <div className="min-h-screen flex flex-col items-center justify-center p-4 text-center">
-        <Link href="/" className="absolute top-4 left-8">
-          <span className="font-bold">BigMid</span>
-        </Link>
         <div className="absolute top-4 right-4">
           <ThemeToggle />
         </div>
@@ -490,9 +487,6 @@ export default function Tetris() {
           crossOrigin="anonymous"
         ></script>
       </head>
-      <Link href="/" className="absolute top-4 left-8">
-        <span className="font-bold">BigMid</span>
-      </Link>
       {/* Theme toggle in top right corner */}
       <div className="absolute top-4 right-4">
         <ThemeToggle />
